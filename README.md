@@ -108,6 +108,6 @@ Nothing has to be typed in by hand: `CMakeLists.txt` finds Qt and MinGW inside `
 
 After the first build you can also double-click `build\UU_Arcade.exe` to run it.
 
-**If it fails:** take a screenshot of the Output panel and send it.
+**If it fails:** 
 "Bad CMake executable" means CMake is not installed with Qt: open the Qt Maintenance Tool and tick
 *Developer and Designer Tools → CMake*, then try again.

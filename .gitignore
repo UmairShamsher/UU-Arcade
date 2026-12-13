@@ -1,0 +1,28 @@
+# build output
+build/
+build-*/
+cmake-build-*/
+*.exe
+*.o
+*.obj
+*.dll
+ds_tests
+
+# Qt Creator / qmake leftovers
+*.pro.user
+*.pro.user.*
+*.autosave
+Makefile*
+.qmake.stash
+moc_*
+ui_*
+qrc_*
+
+# the database is created on the first run
+*.db
+
+# editor and OS files
+.vs/
+.idea/
+.DS_Store
+Thumbs.db

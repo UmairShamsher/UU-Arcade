@@ -1,0 +1,7 @@
+{
+    // Nothing to edit here: CMakeLists.txt finds Qt and MinGW inside C:/Qt by itself.
+    "cmake.cmakePath": "C:/Qt/Tools/CMake_64/bin/cmake.exe",
+    "cmake.generator": "MinGW Makefiles",
+    "cmake.buildDirectory": "${workspaceFolder}/build",
+    "cmake.configureOnOpen": true
+}
